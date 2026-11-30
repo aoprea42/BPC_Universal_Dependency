@@ -1,0 +1,603 @@
+{
+  "config": {
+    "preset": "multilingual",
+    "smoke": true,
+    "ud_ref": "r2.17",
+    "model_revision": "main",
+    "alpha": 0.5,
+    "samples_per_epoch": null,
+    "target": "hyw_armtdp",
+    "mode": "gold",
+    "strip_subtypes": true,
+    "max_seq_length": 2048,
+    "max_new_tokens": 2048,
+    "train_batch": 1,
+    "grad_accum": 16,
+    "eval_batch": 1,
+    "epochs": 3,
+    "lr": 0.0001,
+    "rank": 16,
+    "lora_alpha": 32,
+    "dropout": 0.05,
+    "legacy_n_eval": 10,
+    "legacy_max_words": 40,
+    "legacy_seed": 123,
+    "full_test": true,
+    "generation_budget": "fixed",
+    "treebanks": [
+      "hyw_armtdp",
+      "sq_staf"
+    ]
+  },
+  "model": "llama-3.1-instruct",
+  "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "seed": 42,
+  "data": {
+    "hyw_armtdp": {
+      "train": "dc62b71b963f2b03efbf8ea203bfa0095f38b1941369517046bb64d2cfb1d10f",
+      "dev": "d263d8580c66c012c5a12fdb25dcb8533b5961d8ba34e580a6b60d659b32884e",
+      "test": "cf74cf3bd1728e8ea940a00bfd3cb03d1cd68a14c2d3a60ac4e59dd05c9e7e8f"
+    },
+    "sq_staf": {
+      "train": "afd5faa6893363a23143f37ceed28ff194a4dde9c300124d9ef6eb0465ced97a",
+      "dev": "9cabb2937fea2870246cca249b1d4818502a7d382255fbf7377d8d7c9f0a26e7",
+      "test": "c693a5370df5228445e45cbe72329800d0513cf7bdd71602e7b5f245405131f9"
+    }
+  },
+  "prompt": "Annotate the following gold-tokenized {language} sentence using the Universal Dependencies (UD) annotation conventions of the {language} {treebank} treebank.\n\nProduce a CoNLL-U table with exactly ten TAB-separated columns in this order: ID, FORM, LEMMA, UPOS, XPOS, FEATS, HEAD, DEPREL, DEPS, MISC.\nThe column header is already provided. Generate only the token rows. Do not repeat the header, add comments, explanations, or Markdown formatting.\n\nANNOTATION RULES:\n1. Produce exactly one row for each input token, including punctuation. Preserve the original token order and spelling exactly.\n2. Each row must contain exactly ten fields separated by nine TAB characters. Do not replace TABs with spaces.\n3. ID: assign consecutive integer IDs starting at 1. FORM: copy the corresponding input token without modification.\n4. LEMMA: provide the dictionary form of the token. UPOS: use a standard Universal Dependencies part-of-speech tag.\n5. XPOS: provide the treebank's language-specific POS tag, or _ if unannotated. FEATS: use standard UD morphological features in Key=Value format, separated by | when multiple features are present; use _ when absent.\n6. HEAD: provide the integer ID of the syntactic head. Use 0 for the root. DEPREL: provide the corresponding UD dependency relation, using lowercase labels such as nsubj, obj, or root.\n7. DEPS and MISC: follow the treebank annotation conventions; use _ if no information is available.\n8. The dependency structure must form one valid tree: exactly one token must have HEAD=0 and DEPREL=root. All other heads must refer to valid token IDs. Do not create self-dependencies or cycles.\n\nAfter the final token row, output one blank line and stop.\n\n",
+  "sample_hash": "aa572787b30bae2449503f3f6ee4e7359e446499b92db1d1c9400ce50d7d5441",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "bitsandbytes": "0.45.5",
+    "datasets": "3.5.0"
+  },
+  "implementation": "sft_hyw_sq_v2",
+  "mixture": [
+    {
+      "treebank": "hyw_armtdp",
+      "eligible": 3948,
+      "drawn": 107,
+      "share": 0.8359375,
+      "unique": 107
+    },
+    {
+      "treebank": "sq_staf",
+      "eligible": 146,
+      "drawn": 21,
+      "share": 0.1640625,
+      "unique": 21
+    }
+  ],
+  "length_stats": [
+    {
+      "treebank": "hyw_armtdp",
+      "original": 5274,
+      "eligible": 3948,
+      "excluded": 1326
+    },
+    {
+      "treebank": "sq_staf",
+      "original": 160,
+      "eligible": 146,
+      "excluded": 14
+    }
+  ],
+  "sampled_ids": [
+    [
+      "hyw_armtdp",
+      "news-0028-00100427"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-000B059P"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000V-000V02L3"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000K-000H01HQ"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0022-000403V4"
+    ],
+    [
+      "hyw_armtdp",
+      "news-0027-000D043O"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-000M04R5"
+    ],
+    [
+      "sq_staf",
+      "STAF__134"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002C-003804HG"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0023-000103SP"
+    ],
+    [
+      "sq_staf",
+      "STAF__110"
+    ],
+    [
+      "hyw_armtdp",
+      "news-0020-000A03SN"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001T-000203EJ"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002V-00030653"
+    ],
+    [
+      "sq_staf",
+      "STAF__66"
+    ],
+    [
+      "hyw_armtdp",
+      "news-0014-000A02OU"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0018-000502UB"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000F-000E015S"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002V-000V0673"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0036-000506K4"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002K-001M05O0"
+    ],
+    [
+      "sq_staf",
+      "STAF__46"
+    ],
+    [
+      "hyw_armtdp",
+      "reviews-002J-000P05KI"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001P-000703AK"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000I-00040192"
+    ],
+    [
+      "sq_staf",
+      "STAF__172"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-0008-000800AI"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000T-0007029S"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000H0497"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-000A059G"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000V-000702HI"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002K-001A05NI"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-001L-00090384"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000J-001O01EO"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000J-002101F5"
+    ],
+    [
+      "sq_staf",
+      "STAF__63"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000E-000G010K"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000Q-001101SS"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-0007058K"
+    ],
+    [
+      "sq_staf",
+      "STAF__184_2"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002V-000T0671"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000E-000400VC"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001I-00020352"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000S04AB"
+    ],
+    [
+      "sq_staf",
+      "STAF__88"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000T-000P02BG"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-0008-000700AC"
+    ],
+    [
+      "hyw_armtdp",
+      "social-0037-001S06PO"
+    ],
+    [
+      "hyw_armtdp",
+      "news-003D-000606VO"
+    ],
+    [
+      "hyw_armtdp",
+      "reviews-002J-000C05CK"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000S04AC"
+    ],
+    [
+      "sq_staf",
+      "STAF__35"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001H-0003035N"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0018-000402U5"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-0008-000K00BP"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000I-000R01BR"
+    ],
+    [
+      "hyw_armtdp",
+      "social-0037-001D06OG"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000E-0021014H"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-002704T8"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-000B01TM"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0031-000706BG"
+    ],
+    [
+      "hyw_armtdp",
+      "news-003D-000206US"
+    ],
+    [
+      "hyw_armtdp",
+      "reviews-002J-000G05EV"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-000V01UI"
+    ],
+    [
+      "hyw_armtdp",
+      "news-0016-000302PK"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002C-002R04GM"
+    ],
+    [
+      "hyw_armtdp",
+      "web-0033-000S06F3"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-004B022I"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002V-000K066A"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-004T0237"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-003L021O"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000K-000A01H9"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001V-003B03RB"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001U-000S03HB"
+    ],
+    [
+      "sq_staf",
+      "STAF__187"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000V-001302LS"
+    ],
+    [
+      "sq_staf",
+      "STAF__38"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-0008-000P00BU"
+    ],
+    [
+      "sq_staf",
+      "STAF__80"
+    ],
+    [
+      "sq_staf",
+      "STAF__146"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000V-000A02HS"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0036-000B06L8"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-00080480"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001V-001L03N3"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002C-003804HC"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-001604RU"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002C-003Q04IM"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0031-000806BL"
+    ],
+    [
+      "hyw_armtdp",
+      "reviews-002J-000F05E3"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000E-001Q013U"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-001B04S4"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0022-000603VB"
+    ],
+    [
+      "sq_staf",
+      "STAF__94"
+    ],
+    [
+      "sq_staf",
+      "STAF__45"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-003804UO"
+    ],
+    [
+      "hyw_armtdp",
+      "spoken-002Q-000705UK"
+    ],
+    [
+      "sq_staf",
+      "STAF__34"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001V-001O03NI"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000V-000A02I4"
+    ],
+    [
+      "sq_staf",
+      "STAF__67"
+    ],
+    [
+      "hyw_armtdp",
+      "wiki-002U-000V063A"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000T04AD"
+    ],
+    [
+      "sq_staf",
+      "STAF__91"
+    ],
+    [
+      "sq_staf",
+      "STAF__16"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000K-000M01IN"
+    ],
+    [
+      "sq_staf",
+      "STAF__114"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-000A059E"
+    ],
+    [
+      "hyw_armtdp",
+      "social-0037-000U06NH"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002C-003804HD"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000I-000R01BJ"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-0001054I"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-000704QF"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0022-000603VE"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-004D022N"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000O04A2"
+    ],
+    [
+      "hyw_armtdp",
+      "news-003D-000D070M"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-002A-000R04RH"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000I-000J01AV"
+    ],
+    [
+      "hyw_armtdp",
+      "news-000T-0008029T"
+    ],
+    [
+      "hyw_armtdp",
+      "fiction-000K-000C01HG"
+    ],
+    [
+      "hyw_armtdp",
+      "news-0028-000V041T"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0018-000202SN"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-000R-002S020O"
+    ],
+    [
+      "hyw_armtdp",
+      "news-001V-001H03MN"
+    ],
+    [
+      "hyw_armtdp",
+      "reviews-002J-000C05D6"
+    ],
+    [
+      "hyw_armtdp",
+      "blog-0024-000E048P"
+    ],
+    [
+      "hyw_armtdp",
+      "nonfiction-002I-0003056H"
+    ],
+    [
+      "sq_staf",
+      "STAF__83"
+    ]
+  ]
+}
