@@ -1,0 +1,17 @@
+{
+  "best_checkpoint": "checkpoint-8",
+  "dev_scores": [
+    {
+      "checkpoint": "checkpoint-8",
+      "UAS": 0.0,
+      "LAS": 0.0,
+      "F1": 0.0,
+      "LEMMA": 0.0,
+      "UPOS": 0.0,
+      "FEATS": 0.0,
+      "invalid": 100.0,
+      "recovered": 0.0,
+      "n": 8
+    }
+  ]
+}
