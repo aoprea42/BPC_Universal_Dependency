@@ -1,0 +1,17 @@
+{
+  "best_checkpoint": "checkpoint-8",
+  "dev_scores": [
+    {
+      "checkpoint": "checkpoint-8",
+      "UAS": 2.4539877300613497,
+      "LAS": 0.6134969325153374,
+      "F1": 0.7905138339920948,
+      "LEMMA": 1.2269938650306749,
+      "UPOS": 4.9079754601226995,
+      "FEATS": 0.6134969325153374,
+      "invalid": 87.5,
+      "recovered": 0.0,
+      "n": 8
+    }
+  ]
+}
