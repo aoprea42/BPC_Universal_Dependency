@@ -1,0 +1,25 @@
+[
+  {
+    "loss": 0.4193,
+    "grad_norm": 0.8762518167495728,
+    "learning_rate": 0.0,
+    "epoch": 0.125,
+    "step": 1
+  },
+  {
+    "loss": 0.3139,
+    "grad_norm": 0.5703242421150208,
+    "learning_rate": 6.112604669781572e-05,
+    "epoch": 0.625,
+    "step": 5
+  },
+  {
+    "train_runtime": 433.9627,
+    "train_samples_per_second": 0.295,
+    "train_steps_per_second": 0.018,
+    "total_flos": 4563847498948608.0,
+    "train_loss": 0.28947198390960693,
+    "epoch": 1.0,
+    "step": 8
+  }
+]
