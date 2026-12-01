@@ -1,0 +1,41 @@
+{
+  "best_checkpoint": "checkpoint-8",
+  "dev_scores": [
+    {
+      "checkpoint": "checkpoint-8",
+      "UAS": 1.2269938650306749,
+      "LAS": 0.0,
+      "F1": 0.0,
+      "LEMMA": 3.6809815950920246,
+      "UPOS": 4.294478527607362,
+      "FEATS": 1.2269938650306749,
+      "invalid": 87.5,
+      "recovered": 0.0,
+      "n": 8
+    },
+    {
+      "checkpoint": "checkpoint-16",
+      "UAS": 0.6134969325153374,
+      "LAS": 0.0,
+      "F1": 0.0,
+      "LEMMA": 4.294478527607362,
+      "UPOS": 4.294478527607362,
+      "FEATS": 3.067484662576687,
+      "invalid": 87.5,
+      "recovered": 0.0,
+      "n": 8
+    },
+    {
+      "checkpoint": "checkpoint-24",
+      "UAS": 0.6134969325153374,
+      "LAS": 0.0,
+      "F1": 0.0,
+      "LEMMA": 4.294478527607362,
+      "UPOS": 4.294478527607362,
+      "FEATS": 2.4539877300613497,
+      "invalid": 87.5,
+      "recovered": 0.0,
+      "n": 8
+    }
+  ]
+}
