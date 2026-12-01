@@ -1,0 +1,53 @@
+{
+  "model": "llama-3.1",
+  "seed": 42,
+  "method": "QLoRA SFT",
+  "preset": "multilingual",
+  "alpha": 0.5,
+  "run_id": "llama-3.1__multilingual__a0.5__s42__41783911b11a",
+  "ud_ref": "r2.17",
+  "mode": "gold",
+  "representation": "conllu_tabular_v1",
+  "generation_budget": "fixed",
+  "smoke": true,
+  "sampling_strategy": "random_per_epoch",
+  "training_epochs": 3,
+  "sample_hash": "f7916629b7e51a12bded9f93c477a71444f31c544d9355a4d65977bcfa2b7275",
+  "treebank": "sq_staf",
+  "protocol": "smoke_test",
+  "checkpoint": "checkpoint-8",
+  "signature": "17666331c5021a0d65492c9834fd74fa859eb860b1055f3479d3ee7e775c9aa1",
+  "summary": {
+    "UAS": 0.0,
+    "LAS": 0.0,
+    "F1": 0.0,
+    "LEMMA": 0.0,
+    "UPOS": 0.0,
+    "FEATS": 0.0,
+    "invalid": 100.0,
+    "recovered": 0.0,
+    "n": 5
+  },
+  "preds": [
+    {
+      "id": "STAF__5",
+      "pred": "ID\tFORM\tLEMMA\tUPOS\tXPOS\tFEATS\tHEAD\tDEPREL\tDEPS\tMISC\n1\t-\t-\tPUNCT\t_\t_\t2\tpunct\t_\tTranslit=-|LTranslit=-|SpaceAfter=No\n2\tMë\te\tthirr\tkëtu\tPRON\tPrsn\tCase=Acc|Gender=Masc|Number=Sing|Person=1|PronType=Emp\t0\troot\t_\tTranslit=Më|LTranslit=e|SpaceAfter=No\n3\t!\t!\tPUNCT\t_\t_\t2\tpunct\t_\tTranslit=!|LTranslit=!"
+    },
+    {
+      "id": "STAF__165",
+      "pred": "ID\tFORM\tLEMMA\tUPOS\tXPOS\tFEATS\tHEAD\tDEPREL\tDEPS\tMISC\n1\tPastaj\tpastaj\tCCONJ\t_\t_\t9\tcc\t_\tTranslit=Pastaj|LTranslit=pastaj\n2\tunë\tunë\tPRON\t_\tCase=Nom|Number=Sing\t9\tnsubj\t_\tTranslit=uñë|LTranslit=uñë\n3\tnuk\tkam\tAUX\t_\tMood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin\t9\taux\t_\tTranslit=nuk|LTranslit=kam\n4\tkisha\tse\tSUBCONJ\t_\t_\t9\tcop\t_\tTranslit=kishë|LTranslit=së\n5\tsi\tsi\tSCONJ\t_\t_\t10\tmark\t_\tTranslit=si|LTranslit=si\n6\ttë\tkurtoj\tVERB\t_\tAspect=Imp|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Inf|Voice=Act\t9\txcomp\t_\tTranslit=të kurtoj|LTranslit=kurtoj\n7\tnjë\tnjë\tDET\t_\tDefinite=Ind|Gender=Fem|NumType=Card\t8\tdet\t_\tTranslit=një|LTranslit=një\n8\tfestë\tfeste\tNOUN\t_\tAnimacy=Nhum|Case=Acc|Gender=Fem|Number=Sing\t6\tobj\t_\tTranslit=festë|LTranslit=festa\n9\tluajtje\tluajtje\tNOUN\t_\tAnimacy=Nhum|Case=Nom|Gender=Fem|Number=Sing\t0\troot\t_\tTranslit=luajtje|LTranslit=luajtje\n10\tabsolutisht\tabsolutisht\tADV\t_\t_\t9\tadvmod\t_\tTranslit=absolutisht|LTranslit=absolutisht"
+    },
+    {
+      "id": "STAF__154",
+      "pred": "ID\tFORM\tLEMMA\tUPOS\tXPOS\tFEATS\tHEAD\tDEPREL\tDEPS\tMISC\n1\tE\tkupto\tNOUN\t_\tCase=Nom|Definite=Ind|Gender=Masc|Number=Sing\t2\tnmod:poss\t_\tTranslit=E|LTranslit=kupto\n2\tsakaq\tsakë\tNOUN\t_\tCase=Acc|Definite=Def|Gender=Fem|Number=Plur\t0\troot\t_\tTranslit=sakaq|LTranslit=sakë\n3\t:\t:\tPUNCT\t_\tForeign=Yes\t2\tpunct\t_\tTranslit=.|LTranslit=.\n4\tajo\tajo\tPRON\t_\tCase=Nom|Clitic=Yes|PronType=Prs\t9\tobj\t_\tTranslit=ajo|LTranslit=ajo\n5\tkishte\tvish\tVERB\t_\tMood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act\t9\taux\t_\tTranslit=kishte|LTranslit=vish\n6\tnjë\tfushkë\tDET\t_\tDeixis=Prox|NumForm=Word|NumType=Card|PronType=Art\t7\tdet\t_\tTranslit=një|LTranslit=fushkë\n7\tfustan\tfustan\tNOUN\t_\tCase=Acc|Definite=Def|Gender=Masc|Number=Sing\t4\tnsubj\t_\tTranslit=fustan|LTranslit=fustan\n8\ttë\tënë\tAUX\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass\t7\tcop\t_\tTranslit=të|LTranslit=ënë\n9\tri\tri\tADJ\t_\tDegree=Abs\t10\tamod\t_\tTranslit=ri|LTranslit=ri\n10\tderi\tderi\tADV\t_\t_\t11\tadvmod\t_\tTranslit=deri|LTranslit=deri\n11\tErnesti\tErnesti\tPROPN\t_\tAbbr=Yes|NameType=Giv\t12\tnsubj\t_\tTranslit=Ernesti|SpaceAfter=No|LTranslit=Ernesti\n12\tpo\ti\tmark\t_\t_\t13\tdep\t_\tTranslit=pò|LTranslit=i\n13\ti\tmbërthe\tVERB\t_\tAspect=Prog|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin|Voice=Act\t14\txcomp\t_\tTranslit=i|LTranslit=mbërthe\n14\tzinxhirin\tzinxhiri\tNOUN\t_\tCase=Acc|Definite=Def|Gender=Masc|Number=Sing\t15\tobj\t_\tTranslit=zinxhirin|LTranslil=zinxhiri\n15\tgjatë\tgjatë\tADP\t_\tAdpType=Prep\t16\tcase\t_\tTranslit=gjatë|LTranslit=gjatë\n16\tpas\tpas\tADV\t_\t_\t17\tobl\t_\tTranslit=pas|LTranslit=pas\n17\tejtëve\tejtëv\tNOUN\t_\tAnimacy=Nhum|Case=Gen|Definite=Def|Gender=Fem|Number=Plur\t18\tobl\t_\tTranslit=ejtëve|LTranslit=ejtëv\n18\tshoqizorit\tshoqizori\tNOUN\t_\tCase=Gen|Definite=Def|Gender=Masc|Number=Sing\t19\tobl\t_\tTranslit=shoqizorit|LTranslit=shoqizori\n19\tlaboratorisë\tlaboratori\tNOUN\t_\tCase=Gen|Definite=Def|Gender=Fem|Number=Sing\t20\tobl\t_\tTranslit=laboratorisë|LTranslit=laboratori\n20\tte\tënë\tAUX\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass\t21\tcop\t_\tTranslit=te|LTranslit=ënë\n21\tardhur\tardhur\tVERB\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Mid\t22\tadvcl\t_\tTranslit=ardhur|LTranslit=ardhur\n22\tnga\tnga\tADP\t_\tAdpType=Prep\t23\tcase\t_\tTranslit=nga|LTranslit=nga\n23\tqyteti\tqytet\tNOUN\t_\tCase=Dat|Definite=Def|Gender=Masc|Number=Sing\t24\tobl\t_\tTranslit=qyteti|LTranslit=qytet\n24\tduke\tdukur\tVERB\t_\tAspect=Prog|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin|Voice=Act\t25\tadvcl\t_\tTranslit=dukue|LTranslit=dukur\n25\tndaluar\tndaluar\tVERB\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Act\t26\tadvcl\t_\tTranslit=ndaluar|LTranslit=ndaluar\n26\trrugicave\trrugicë\tNOUN\t_\tCase=Dat|Definite=Def|Gender=Fem|Number=Plur\t27\tobl\t_\tTranslit=rrugicave|LTranslit=rrugicë\n27\tedhe\tedhe\tCCONJ\t_\t_\t28\tcc\t_\tTranslit=edhe|LTranslit=edhe\n28\tata\tai\tPRON\t_\tCase=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Dem\t29\tnsubj\t_\tTranslit=ata|LTranslit=ai\n29\tishte\tishtë\tVERB\t_\tAspect=Imp|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Imp|VerbForm=Fin|Voice=Act\t30\tparataxis\t_\tSpaceAfter=No|Translit=ishte|LTranslit=ishtë\n30\tngushtë\tngushtë\tADV\t_\t_\t31\tadvmod\t_\tTranslit=ngushtë|LTranslit=ngushtë\n31\tarmiqun\tarmik\tNOUN\t_\tCase=Acc|Definite=Def|Gender=Masc|Number=Sing\t32\tobj\t_\tTranslit=armiqun|LTranslit=armik\n32\tpara\tpara\tADP\t_\tAdpType=Prep\t33\tcase\t_\tTranslit=para|LTranslit=para\n33\tta\tënë\tAUX\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass\t34\tcop\t_\tTranslit=ta|LTranslit=ënë\n34\tarsye\tarsye\tNOUN\t_\tCase=Acc|Definite=Ind|Gender=Fem|Number=Sing\t35\tobl\t_\tTranslit=arsje|LTranslit=arsye\n35\tkaq\tkaq\tADV\t_\t_\t36\tadvmod\t_\tTranslit=kaq|LTranslit=kaq\n36\ttrim\ttrim\tADJ\t_\tDegree=Pos\t37\tamod\t_\tTranslit=trim|LTranslit=trim\n37\tështë\tishtë\tVERB\t_\tAspect=Imp|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Imp|VerbForm=Fin|Voice=Act\t38\tparataxis\t_\tTranslit='është|LTranslit=ishtë\n38\tarmiku\tarmik\tNOUN\t_\tCase=Nom|Definite=Def|Gender=Masc|Number=Sing\t39\tnsubj\t_\tTranslit=armiku|LTranslit=armik\n39\ti\tënë\tAUX\t_\tAspect=Perf|Mood=Sub|Number=Sing|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass\t40\tcop\t_\tTranslit=i|LTranslit=ënë\n40\tlehtësirë\tlehtësi\tNOUN\t_\tCase=Acc|Definite=Def|Gender=Fem|Number=Sing\t41\tobj\t_\tTranslit=lehtësirë|LTranslit=lehtësi\n41\tderisa\tderisa\tSCONJ\t_\t_\t42\tmark\t_\tTranslit=derisa|LTranslit=derisa\n42\taj\tai\tPRON"
+    },
+    {
+      "id": "STAF__4",
+      "pred": "ID\tFORM\tLEMMA\tUPOS\tXPOS\tFEATS\tHEAD\tDEPREL\tDEPS\tMISC\n1\tUnë\ti\tPRON\t_\tCase=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs\t2\tnsubj\t_\tTranslit=Unë|LTranslit=i\n2\ti\te\tLINK\t_\tLinkType=Gesell\t0\troot\t_\tTranslit=i|LTranslit=e\n3\tluajta\tsheh\tVERB\t_\tAspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act\t2\txcomp\t_\tTranslit=luajta|LTranslit=sheh\n4\tsyrin\tsyra\tNOUN\t_\tAnimacy=Nhum|Case=Acc|Definite=Def|Gender=Fem|Number=Sing\t3\tobj\t_\tTranslit=syrin|LTranslit=syra\n5\tdhe\tdhe\tCCONJ\t_\t_\t9\tcc\t_\tTranslit=dhe|LTranslit=dhe\n6\tprisha\tfytyrë\tNOUN\t_\tAnimacy=Nhum|Case=Acc|Definite=Def|Gender=Fem|Number=Sing\t9\tobj\t_\tTranslit=prisha|LTranslit=fytyrë\n7\tfytyrën\tfytyrë\tNOUN\t_\tAnimacy=Nhum|Case=Acc|Definite=Def|Gender=Fem|Number=Sing\t6\tcompound:lvc\t_\tSpaceAfter=No|Translit=fytyrën|LTranslit=fytyrë\n8\t-\t-\tPUNCT\t_\t_\t9\tpunct\t_\tTranslit=-|LTranslit=-\n9\tdhënë\tshkruar\tAUX\t_\tGender=Fem|Number=Plur|Person=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass\t3\tacl:relcl\t_\tTranslit=dhënë|LTranslit=shkruar\n10\ttë\ti\tPRON\t_\tCase=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs\t11\texpl\t_\tTranslit=të|LTranslit=i\n11\theshtte\thesh\tVERB\t_\tAspect=Imp|Mood=Sub|Number=Sing|Person=3|Polarity=Neg|Tense=Pres|VerbForm=Fin|Voice=Act\t9\tcop\t_\tTranslit=heshtte|LTranslit=hesh"
+    },
+    {
+      "id": "STAF__144_145",
+      "pred": "ID\tFORM\tLEMMA\tUPOS\tXPOS\tFEATS\tHEAD\tDEPREL\tDEPS\tMISC\n1\t–\t-\tPUNCT\t_\t_\t10\tpunct\t_\tSpaceAfter=No\n2\tÇfarë\tçfarë\tPRON\t_\tCase=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Int\t10\tobj\t_\tTranslit=Çfarë\n3\tështë\tkur\tVERB\t_\tMood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin\t10\tcop\t_\tTranslit='është\n4\tkjo\tkjo\tDET\t_\tGender=Fem|Number=Sing\t10\tdet\t_\tTranslit=kjo\n5\t?\t?\tPUNCT\t_\t_\t10\tpunct\t_\tTranslit=?\n6\tpyeti\tpyete\tVERB\t_\tMood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin\t10\taux\t_\tTranslit=pyeti\n7\tinstinktivisht\tinstinktivisht\tADV\t_\t_\t10\tadvmod\t_\tTranslit=instinktivisht\n8\tErnesti\tErnesti\tPROPN\t_\tAnimacy=Nhum|Case=Acc|Definite=Def|NameType=Giv|Number=Sing\t10\tnsubj\t_\tTranslit=Ermesti\n9\tndërsa\tbuzaqeshje\tNOUN\t_\tAnimacy=Nhum|Case=Nom|Definite=Def|Gender=Fem|Number=Sing\t10\tconj\t_\tTranslit=ndërsa|LTranslit=buzëqeshe\n10\tbuzëqeshte\tbuzëqeshtë\tADJ\t_\tDegree=Pos\t0\troot\t_\tTranslit=buzëqeshte|LTranslit=buzëqeshtë\n11\t.\t.\tPUNCT\t_\t_\t10\tpunct\t_\tTranslit=."
+    }
+  ]
+}
